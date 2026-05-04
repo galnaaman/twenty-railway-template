@@ -1,0 +1,7 @@
+[build]
+dockerfilePath = ""
+
+[deploy]
+healthcheckPath = "/healthz"
+healthcheckTimeout = 100
+restartPolicyType = "always"
